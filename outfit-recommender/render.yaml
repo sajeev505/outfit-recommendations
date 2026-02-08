@@ -1,0 +1,86 @@
+# =============================================================================
+# Render Blueprint Configuration
+# =============================================================================
+# Deploy with: render.yaml in root directory
+# Render reads this file automatically
+# =============================================================================
+
+services:
+  # ---------------------------------------------------------------------------
+  # Backend API
+  # ---------------------------------------------------------------------------
+  - type: web
+    name: outfit-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    plan: free
+    region: oregon
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: PORT
+        value: 8000
+      - key: HOST
+        value: 0.0.0.0
+      - key: LOG_LEVEL
+        value: info
+      - key: DEBUG
+        value: false
+      - key: REDIS_HOST
+        fromService:
+          type: redis
+          name: outfit-redis
+          property: host
+      - key: REDIS_PORT
+        fromService:
+          type: redis
+          name: outfit-redis
+          property: port
+      - key: AI_PROVIDER
+        value: template
+      - key: AI_TIMEOUT
+        value: "2.0"
+      - key: AI_DAILY_BUDGET
+        value: "10.0"
+      # Add these manually in Render dashboard for security:
+      # - OPENAI_API_KEY
+      # - ANTHROPIC_API_KEY
+
+  # ---------------------------------------------------------------------------
+  # Frontend Static Site
+  # ---------------------------------------------------------------------------
+  - type: web
+    name: outfit-frontend
+    runtime: static
+    buildCommand: cd frontend && npm ci && npm run build
+    staticPublishPath: ./frontend/dist
+    pullRequestPreviewsEnabled: true
+    headers:
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_API_URL
+        fromService:
+          type: web
+          name: outfit-backend
+          property: url
+
+  # ---------------------------------------------------------------------------
+  # Redis Cache
+  # ---------------------------------------------------------------------------
+  - type: redis
+    name: outfit-redis
+    plan: free
+    maxmemoryPolicy: allkeys-lru
+    ipAllowList: []  # Allow all IPs (internal access only)

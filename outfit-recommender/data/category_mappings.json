@@ -1,0 +1,7118 @@
+{
+  "component_types": {
+    "TOP": [
+      "hoodie",
+      "t shirt",
+      "sweater",
+      "sweatshirt",
+      "jacket",
+      "jackets",
+      "tank top",
+      "polo shirt",
+      "shirts",
+      "shirt",
+      "weatherproof clothing",
+      "co-ord set",
+      "wearable items",
+      "tops",
+      "apparel",
+      "outerwear",
+      "clothing set"
+    ],
+    "BOTTOM": [
+      "dress",
+      "pants",
+      "jeans",
+      "shorts",
+      "skirt",
+      "trousers",
+      "leggings",
+      "one-piece"
+    ],
+    "FOOTWEAR": [
+      "sneakers",
+      "running shoes",
+      "slides",
+      "clogs",
+      "hiking shoes",
+      "oxfords",
+      "boots",
+      "loafers",
+      "slippers",
+      "shoe laces",
+      "shoe trees",
+      "sneaker care",
+      "shoe racks & organizers",
+      "casual footwear",
+      "performance footwear",
+      "shoes",
+      "sandals",
+      "daily footwear",
+      "formal footwear",
+      "footwear accessories"
+    ],
+    "ACCESSORY": [
+      "bracelets",
+      "rings",
+      "necklaces & pendants",
+      "earrings",
+      "pendant",
+      "chains",
+      "analog watches",
+      "digital watches",
+      "quartz watches",
+      "mechanical watches",
+      "fitness trackers",
+      "sunglasses",
+      "protective eyewear",
+      "wallets",
+      "card holders",
+      "belts",
+      "caps",
+      "backpacks & outdoor storage",
+      "handbags",
+      "totes",
+      "duffel bags",
+      "messenger & shoulder bags",
+      "purses",
+      "cases",
+      "socks",
+      "jewelry",
+      "watches",
+      "bags",
+      "accessories",
+      "wearable technology",
+      "eyewear",
+      "luggage"
+    ]
+  },
+  "color_map": {
+    "black": "#000000",
+    "white": "#FFFFFF",
+    "red": "#FF0000",
+    "blue": "#0000FF",
+    "green": "#008000",
+    "yellow": "#FFFF00",
+    "orange": "#FFA500",
+    "purple": "#800080",
+    "pink": "#FFC0CB",
+    "brown": "#8B4513",
+    "grey": "#808080",
+    "gray": "#808080",
+    "navy": "#000080",
+    "beige": "#F5F5DC",
+    "cream": "#FFFDD0",
+    "olive": "#808000",
+    "burgundy": "#800020",
+    "maroon": "#800000",
+    "teal": "#008080",
+    "coral": "#FF7F50",
+    "gold": "#FFD700",
+    "silver": "#C0C0C0",
+    "tan": "#D2B48C",
+    "khaki": "#C3B091",
+    "ivory": "#FFFFF0",
+    "lavender": "#E6E6FA",
+    "turquoise": "#40E0D0",
+    "mint": "#98FF98",
+    "peach": "#FFCBA4",
+    "salmon": "#FA8072",
+    "magenta": "#FF00FF",
+    "cyan": "#00FFFF",
+    "indigo": "#4B0082",
+    "violet": "#EE82EE",
+    "charcoal": "#36454F",
+    "slate": "#708090",
+    "taupe": "#483C32",
+    "rust": "#B7410E",
+    "mustard": "#FFDB58",
+    "aqua": "#00FFFF",
+    "forest": "#228B22",
+    "crimson": "#DC143C",
+    "scarlet": "#FF2400",
+    "rose": "#FF007F",
+    "blush": "#DE5D83",
+    "sand": "#C2B280",
+    "chocolate": "#7B3F00",
+    "coffee": "#6F4E37",
+    "caramel": "#FFD59A",
+    "nude": "#E3BC9A",
+    "champagne": "#F7E7CE",
+    "bone": "#E3DAC9",
+    "ash": "#B2BEB5",
+    "stone": "#928E85",
+    "graphite": "#383838",
+    "onyx": "#353935",
+    "jet": "#343434",
+    "ebony": "#555D50",
+    "off-white": "#FAF9F6",
+    "offwhite": "#FAF9F6",
+    "multi": "#RAINBOW",
+    "multicolor": "#RAINBOW",
+    "rainbow": "#RAINBOW"
+  },
+  "color_families": {
+    "neutral": [
+      "black",
+      "white",
+      "grey",
+      "gray",
+      "beige",
+      "cream",
+      "ivory",
+      "tan",
+      "khaki",
+      "taupe",
+      "bone",
+      "ash",
+      "stone",
+      "nude",
+      "champagne",
+      "off-white",
+      "offwhite",
+      "charcoal",
+      "graphite"
+    ],
+    "warm": [
+      "red",
+      "orange",
+      "yellow",
+      "brown",
+      "burgundy",
+      "maroon",
+      "coral",
+      "gold",
+      "tan",
+      "peach",
+      "salmon",
+      "rust",
+      "mustard",
+      "crimson",
+      "scarlet",
+      "rose",
+      "sand",
+      "chocolate",
+      "coffee",
+      "caramel"
+    ],
+    "cool": [
+      "blue",
+      "green",
+      "purple",
+      "pink",
+      "navy",
+      "teal",
+      "turquoise",
+      "mint",
+      "lavender",
+      "cyan",
+      "indigo",
+      "violet",
+      "aqua",
+      "forest"
+    ]
+  },
+  "style_keywords": {
+    "casual": [
+      "casual",
+      "everyday",
+      "relaxed",
+      "comfortable",
+      "easy",
+      "laid-back",
+      "weekend",
+      "chill",
+      "basic",
+      "simple"
+    ],
+    "formal": [
+      "formal",
+      "elegant",
+      "office",
+      "business",
+      "professional",
+      "dress",
+      "suit",
+      "corporate",
+      "executive",
+      "smart"
+    ],
+    "streetwear": [
+      "street",
+      "urban",
+      "hip-hop",
+      "skate",
+      "graffiti",
+      "hypebeast",
+      "supreme",
+      "off-white",
+      "bape",
+      "stussy",
+      "palace"
+    ],
+    "athletic": [
+      "sport",
+      "running",
+      "fitness",
+      "gym",
+      "training",
+      "workout",
+      "active",
+      "performance",
+      "athletic",
+      "exercise",
+      "yoga",
+      "marathon"
+    ],
+    "vintage": [
+      "vintage",
+      "retro",
+      "classic",
+      "old-school",
+      "throwback",
+      "heritage",
+      "nostalgic",
+      "antique",
+      "90s",
+      "80s",
+      "70s"
+    ],
+    "luxury": [
+      "premium",
+      "designer",
+      "luxury",
+      "high-end",
+      "exclusive",
+      "boutique",
+      "couture",
+      "fashion",
+      "deluxe",
+      "elite"
+    ],
+    "minimalist": [
+      "minimal",
+      "minimalist",
+      "simple",
+      "clean",
+      "understated",
+      "basic",
+      "essential",
+      "sleek",
+      "modern"
+    ],
+    "bohemian": [
+      "boho",
+      "bohemian",
+      "hippie",
+      "free-spirit",
+      "artsy",
+      "eclectic",
+      "ethnic",
+      "tribal",
+      "folk"
+    ],
+    "preppy": [
+      "preppy",
+      "ivy",
+      "collegiate",
+      "polo",
+      "tennis",
+      "yacht",
+      "country club",
+      "classic american"
+    ],
+    "grunge": [
+      "grunge",
+      "punk",
+      "rock",
+      "edgy",
+      "alternative",
+      "distressed",
+      "ripped"
+    ]
+  },
+  "product_classifications": {
+    "NFAICCKS331": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "minimalist"
+      ]
+    },
+    "PMUMYUOON947": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "maroon",
+        "hex": "#800000",
+        "family": "warm"
+      },
+      "styles": [
+        "casual",
+        "vintage",
+        "luxury",
+        "minimalist",
+        "preppy"
+      ]
+    },
+    "PMUMYUKET945": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "vintage",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "PMUMYURAY729": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "gray",
+        "hex": "#808080",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "vintage",
+        "luxury",
+        "minimalist",
+        "preppy"
+      ]
+    },
+    "PMUMYULUE233": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "casual",
+        "vintage",
+        "luxury",
+        "minimalist",
+        "preppy"
+      ]
+    },
+    "BFEOFGOESTESTLI": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "streetwear",
+        "athletic",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "PMUMYUKET237": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "vintage",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "PMUMYUPLE600": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "purple",
+        "hex": "#800080",
+        "family": "cool"
+      },
+      "styles": [
+        "casual",
+        "vintage",
+        "luxury",
+        "minimalist",
+        "preppy"
+      ]
+    },
+    "POLITE03F3E0": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "preppy"
+      ]
+    },
+    "FEAACKB108D2": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic",
+        "minimalist"
+      ]
+    },
+    "APPESPUHOAPLODASLSTLIBL": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "streetwear",
+        "athletic",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "APPFEOFGOESHOPL": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "streetwear",
+        "athletic",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "POLACKD5EC55": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "preppy"
+      ]
+    },
+    "ALLREY6A6B3A": {
+      "component_type": "BOTTOM",
+      "color": {
+        "primary": "grey",
+        "hex": "#808080",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "FEARAYD76D70": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "gray",
+        "hex": "#808080",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic",
+        "minimalist"
+      ]
+    },
+    "GOKEKECLTSHBLAPBL_G_FD65TS0024SO_99J": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "vintage"
+      ]
+    },
+    "APPFEOFGOESSSTSPL": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "streetwear",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "GOATFEAAND259": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "sand",
+        "hex": "#C2B280",
+        "family": "warm"
+      },
+      "styles": [
+        "casual",
+        "athletic",
+        "minimalist"
+      ]
+    },
+    "CABNGE0E81C8": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "HWHASAVY529": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "navy",
+        "hex": "#000080",
+        "family": "cool"
+      },
+      "styles": [
+        "casual",
+        "vintage",
+        "minimalist",
+        "preppy"
+      ]
+    },
+    "KENACK6EA6AB": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "FEARAY51418F": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "gray",
+        "hex": "#808080",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic",
+        "minimalist"
+      ]
+    },
+    "APPFEOFGOESHOOFBL": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "streetwear",
+        "athletic",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "APPFEOFGOESPUHOBL|STLI": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "streetwear",
+        "athletic",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "PMUMYUACK592": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "vintage",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "PMUMYURED910": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "red",
+        "hex": "#FF0000",
+        "family": "warm"
+      },
+      "styles": [
+        "casual",
+        "vintage",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "POLEAR3A4AC6": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "navy",
+        "hex": "#000080",
+        "family": "cool"
+      },
+      "styles": [
+        "casual",
+        "athletic",
+        "preppy"
+      ]
+    },
+    "FEAACKE6D711": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "minimalist"
+      ]
+    },
+    "BESHOSSTA": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "taupe",
+        "hex": "#483C32",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "streetwear",
+        "athletic",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "BLKBLATER886": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "minimalist"
+      ]
+    },
+    "ALLIRT59F83D": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "red",
+        "hex": "#FF0000",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "POLAVY210A52": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "navy",
+        "hex": "#000080",
+        "family": "cool"
+      },
+      "styles": [
+        "preppy"
+      ]
+    },
+    "FKCOCDIE345": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "streetwear",
+        "vintage",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "POLLUE1A8E24": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "athletic",
+        "preppy"
+      ]
+    },
+    "AMILUE2F123E": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "AMIACK50CD0B": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BLKBLAIRT270": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "vintage",
+        "preppy"
+      ]
+    },
+    "FEAACK2DB271": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "minimalist"
+      ]
+    },
+    "BESTESSJEBL": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "streetwear",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "BEIEAM24A63A": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BLK46473BLAIRT614": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "vintage",
+        "preppy"
+      ]
+    },
+    "PMUMYUACK760": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic",
+        "vintage",
+        "luxury",
+        "preppy"
+      ]
+    },
+    "KENIRT21B186": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "orange",
+        "hex": "#FFA500",
+        "family": "warm"
+      },
+      "styles": [
+        "vintage"
+      ]
+    },
+    "APPFEOFGOESHOLIOA": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "streetwear",
+        "athletic",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "GOKEKETIVAOVTSHBLAPBL_G_FD65TS0084SG_99J": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "WOMIRTBB2790": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "TIEIRT179DF2": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "KENIRTDBFD3F": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "preppy"
+      ]
+    },
+    "YGMENKET199": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BLK42889BLAIRT442": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "green",
+        "hex": "#008000",
+        "family": "cool"
+      },
+      "styles": [
+        "vintage",
+        "preppy"
+      ]
+    },
+    "APPESHOSM": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "streetwear",
+        "athletic",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "SOHEAM025E49": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic",
+        "minimalist"
+      ]
+    },
+    "APPFEOFGOESHOSSEG": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "streetwear",
+        "athletic",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "POLACK722593": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "preppy"
+      ]
+    },
+    "BIGIRTD43BE6": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "taupe",
+        "hex": "#483C32",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "YEFORUMXCINDER": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "ADIITED9C45A": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "90BLCA": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic",
+        "grunge"
+      ]
+    },
+    "ADYE35V2CABE": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "GOONCLBLIVSHBL": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "BADORSAOGCLWH": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "JORTOED430DD": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "CLOACKDA7DC5": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "AIFO1LO07TRWH": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "BADSAOGMAGOME(WSAPR": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "maroon",
+        "hex": "#800000",
+        "family": "warm"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "AIRITE41C51E": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "BAIJO1RELOOGMO": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "athletic",
+        "vintage"
+      ]
+    },
+    "BADSAOGCLWHCOBL(W": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "BAIJOBRTO2.": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "AIRATE494E35": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "BJO1LOSELELIBR": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "brown",
+        "hex": "#8B4513",
+        "family": "warm"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "YESLON": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "onyx",
+        "hex": "#353935",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BADSAOGBLGU": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "DULOPA": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "BYESLSALGRE": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "slate",
+        "hex": "#708090",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "ZIOATE978BD3": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "athletic",
+        "vintage"
+      ]
+    },
+    "BYEEBOV2DASA": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "BADSAOGCRWHSAST(W": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "CLOPSE1EBDA8": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "ADIACK1B6B47": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "BADSAOGBLWHGU": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "BJO1LOSECOMIBLMU": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "AIRREY91F182": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "grey",
+        "hex": "#808080",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "YESLIAZURE": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GOONCLALBLSHBL": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "AIR0254FC9E6": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "athletic",
+        "vintage"
+      ]
+    },
+    "YEBO35V2ON": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "onyx",
+        "hex": "#353935",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "CLOACK2A1789": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "BNEBA53WHSINA": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "silver",
+        "hex": "#C0C0C0",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "YEBO35V2DABL": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "ADIACK4EDDAF": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "BNEBA90RACL": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "GOONCL5ALBLSHBL": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "BADSAWHBLGU(W": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "BAIFO107TRBL": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "GOONCL5ALWHSHWH": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "HANSKYC2DF50": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "navy",
+        "hex": "#000080",
+        "family": "cool"
+      },
+      "styles": [
+        "athletic",
+        "preppy"
+      ]
+    },
+    "NIKAVYE5EE6C": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic",
+        "vintage"
+      ]
+    },
+    "BADYESLDAON": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "onyx",
+        "hex": "#353935",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BNDULOPOBL": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "YEBO35V2BO": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "bone",
+        "hex": "#E3DAC9",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "BAIFO107WHBL": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "NIKLUEAA5F53": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "casual",
+        "athletic",
+        "vintage"
+      ]
+    },
+    "YESLBO20": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "bone",
+        "hex": "#E3DAC9",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BADSAOGFOWHGR": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "BADSAOGWHBUGU": {
+      "component_type": "BOTTOM",
+      "color": {
+        "primary": "burgundy",
+        "hex": "#800020",
+        "family": "warm"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "BADYEBO35V2STGR": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "grey",
+        "hex": "#808080",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "NIDULOMO": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "BSAOGNINAGU": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "navy",
+        "hex": "#000080",
+        "family": "cool"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "BNEBA90SESAWH": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "CAS5AV4EEE22": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "APPBCAMTTIGR": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "turquoise",
+        "hex": "#40E0D0",
+        "family": "cool"
+      },
+      "styles": [
+        "casual",
+        "formal"
+      ]
+    },
+    "ANTKITC4F816": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "CASMEN68D03B": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "CASVEFF590C6": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "CASVDF4E1D47": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STACONE5C8CC": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "ANTPESB5DF18": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "minimalist"
+      ]
+    },
+    "CAS011B72256": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BSTQUH2|1.|INTU(F": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "CASUDF5DA16D": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAACK8E8B13": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "SWAOLD34F474": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "gold",
+        "hex": "#FFD700",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STALER1E3276": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BCSNETOR968": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "luxury"
+      ]
+    },
+    "CASVEFE0F9BC": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "SOHLUEE204D5": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "SOHCES7E54DC": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "red",
+        "hex": "#FF0000",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "CASVEF038AE1": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "green",
+        "hex": "#008000",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "ANTPRO262AF3": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "minimalist"
+      ]
+    },
+    "APPBSWXOMBIMOMITOTHMOSO": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "streetwear",
+        "luxury"
+      ]
+    },
+    "SOHITE62A5F0": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "CASVEF7ADFBC": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "green",
+        "hex": "#008000",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "ANTRGE5AF416": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "minimalist"
+      ]
+    },
+    "SWAASEDAEF51": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "APPBSWXOMBIMOMITOURSO": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "streetwear",
+        "luxury"
+      ]
+    },
+    "GOJAJALEBABLACBL_G_213BA006_3000_990": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "VANCESAF04D8": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "SOHCESCEE055": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "SUPRED553696": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "red",
+        "hex": "#FF0000",
+        "family": "warm"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "BTHQUH2FLTUPE": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "CAS9AVEF17D4": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "CORCESC8348C": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAXOZ2CA5CD": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "rose",
+        "hex": "#FF007F",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "THEREDE4C37A": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "red",
+        "hex": "#FF0000",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "CASVEF58AFAD": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "JORACKCC09F5": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "SOHINK4CEF62": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "pink",
+        "hex": "#FFC0CB",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "RHRHOBAG961": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "APPBSWXOMBIMOMITONESO": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "streetwear",
+        "luxury"
+      ]
+    },
+    "THEGHT3555EA": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "THEIONA4BF13": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "rose",
+        "hex": "#FF007F",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXGOYAVY796": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "navy",
+        "hex": "#000080",
+        "family": "cool"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "STAADEF637D9": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "ash",
+        "hex": "#B2BEB5",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAFEE0A54B5": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "coffee",
+        "hex": "#6F4E37",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXGOYEEN850": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "green",
+        "hex": "#008000",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "THEAST25CBF0": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "VANCESFE53B8": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAGAR7D8BC1": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXGUCITE265": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXGOYLUE649": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXPRA049297": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal",
+        "vintage",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "HBGREBGB620": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "green",
+        "hex": "#008000",
+        "family": "cool"
+      },
+      "styles": [
+        "vintage"
+      ]
+    },
+    "STAINK8BD33D": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "pink",
+        "hex": "#FFC0CB",
+        "family": "cool"
+      },
+      "styles": [
+        "vintage"
+      ]
+    },
+    "SUNACK7CA4D5": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "JUSLLI521DC0": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "AIROSH262161": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "AIRDOWBF503F": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "pink",
+        "hex": "#FFC0CB",
+        "family": "cool"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "WMNMAN0F2A57": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "NIKRED87B436": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "SBXPARE3C3FB": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "WMNEEN22E7B9": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "green",
+        "hex": "#008000",
+        "family": "cool"
+      },
+      "styles": [
+        "streetwear",
+        "vintage"
+      ]
+    },
+    "NIKREDE95A2F": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "red",
+        "hex": "#FF0000",
+        "family": "warm"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "AIRINADFC9E0": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "streetwear",
+        "vintage"
+      ]
+    },
+    "NIKITE9FD364": {
+      "component_type": "FOOTWEAR",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "LIFIONEF0FA4": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "RHLIPASE128": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "RAYSES8D6123": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic",
+        "minimalist"
+      ]
+    },
+    "WHWHODED347": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHWHODED291": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHWHODED091": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHWHODED276": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHONLYCAFEF9": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "BSULICASHBAPI": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "WHOBLED0235C": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "RHSUMASE827": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "WHWHODED578": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHONLYCC4ABE": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHWHODED746": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "graphite",
+        "hex": "#383838",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "BLAACK15FA4E": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "M60RAM3D81CE": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "WHWHODED793": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHWHODED414": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHWHODED891": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHWHODED227": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "gold",
+        "hex": "#FFD700",
+        "family": "warm"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "POPASE48E16D": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "WHWHODED541": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHONLY1E965D": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHONLY1F2197": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHONLY36888D": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHWHODED751": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHONLY302DFD": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHWHODED594": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "grey",
+        "hex": "#808080",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "CERECREADDION406": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "WHWHODED691": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHONLY99BF8B": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "graphite",
+        "hex": "#383838",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHWHODED379": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHONLY83C510": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "forest",
+        "hex": "#228B22",
+        "family": "cool"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHONLY2FED18": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "grey",
+        "hex": "#808080",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHOACKC2FB89": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHONLY807967": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHONLYAA0823": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHONLY72A3AF": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHWHODED626": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHWHODED059": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHWHODED607": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHWHODED735": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "gold",
+        "hex": "#FFD700",
+        "family": "warm"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHWHODED830": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "grey",
+        "hex": "#808080",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHWHODED475": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHONLY4280FA": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHWHODED248": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "cream",
+        "hex": "#FFFDD0",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHONLY46C3DC": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "WHWHODED694": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "STOCKXBOTACK629": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXLOUOWN670": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "brown",
+        "hex": "#8B4513",
+        "family": "warm"
+      },
+      "styles": [
+        "streetwear",
+        "luxury"
+      ]
+    },
+    "WHOGER5FE51C": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "minimalist"
+      ]
+    },
+    "WHWHODED256": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "gold",
+        "hex": "#FFD700",
+        "family": "warm"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "RHOLLYFC4222": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "RHOSSOBFACAC": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "RHOTAN8CD9E4": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "tan",
+        "hex": "#D2B48C",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "RHGLAILK723": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "minimalist"
+      ]
+    },
+    "BVDIOMEN692": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "lavender",
+        "hex": "#E6E6FA",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "ARMEDTB8DDEA": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "VERMEN93969E": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "TERMEN25196D": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BVCHAMEN683": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "lavender",
+        "hex": "#E6E6FA",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BVTOMFUM994": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "violet",
+        "hex": "#EE82EE",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BVLMEND92BAD": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "THEMEN22A585": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "PEPINKD25BFA": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "pink",
+        "hex": "#FFC0CB",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BVVALMEN859": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "VERMEN58D8C6": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BPELITRRHVA": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "PEPOWN2C8E6F": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "brown",
+        "hex": "#8B4513",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "RHOASTADF2CF": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GISOUHONOIL434": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "AQVMEN70729B": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GIOTTEA7690D": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "ARM0MLB1F9A9": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BVTOMEDP754": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BVCREMEN522": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BPELITIRAJECRBE": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "YXXMEN721552": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "DIOBAG1C0839": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "gold",
+        "hex": "#FFD700",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BVDIOMEN131": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "rose",
+        "hex": "#FF007F",
+        "family": "warm"
+      },
+      "styles": [
+        "minimalist"
+      ]
+    },
+    "JEAFUM7A03AA": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "VERMENF2AAE1": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LUNMEN9A16D5": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GISOUHONASK275": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "RHBAREAM739": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "cream",
+        "hex": "#FFFDD0",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "RHRHOROR943": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "blush",
+        "hex": "#DE5D83",
+        "family": "neutral"
+      },
+      "styles": [
+        "minimalist"
+      ]
+    },
+    "BVJEANSE966": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "lavender",
+        "hex": "#E6E6FA",
+        "family": "cool"
+      },
+      "styles": [
+        "minimalist"
+      ]
+    },
+    "BVBVLMEN963": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BURMEND9B192": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "SAUMEN3FA50B": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXCHAINA001": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal",
+        "minimalist"
+      ]
+    },
+    "BPELITRUN": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "AOUOVEC6DE7F": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "VANFUMB55AB1": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "yellow",
+        "hex": "#FFFF00",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GISOUHONE33427": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "gold",
+        "hex": "#FFD700",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LIBMEN12FA28": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "KXXMENCBE441": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GISOUHONNEY898": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GISOUGLARIO159": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LATEDP299A10": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "RHPEPINI373": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "gold",
+        "hex": "#FFD700",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GLLIPAZE835": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "formal",
+        "minimalist"
+      ]
+    },
+    "GISOUHONOIL592": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "RHGLAIST508": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GISOUHONDUO255": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "gold",
+        "hex": "#FFD700",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "JADMENB3522D": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "ACQMENF02D35": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GUCMEN96694F": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LHOMEN54DF9B": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "RHOUVE012592": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "blush",
+        "hex": "#DE5D83",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "THESOM6D1B95": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STARTZF62A80": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "rose",
+        "hex": "#FF007F",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BTHQUH2FLTUROQU2.40OZ": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "rose",
+        "hex": "#FF007F",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STALER195451": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "THELER268764": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STALER779EF3": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAESA0B0509": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "pink",
+        "hex": "#FFC0CB",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAADE82CB3F": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAXOZA2D563": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BSTQUH2|1.|INTU(B": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BSTQUH2|1.|INTU(N": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STALER9AFE66": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAXOZFAAD85": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "vintage"
+      ]
+    },
+    "STAXOZE1A535": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BTHQUH2FLTUPE40OZ": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAXOZ2B4155": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "violet",
+        "hex": "#EE82EE",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BLIEDSESTQUH21.(CSE": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BAR18L8BF4E0": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "cream",
+        "hex": "#FFFDD0",
+        "family": "neutral"
+      },
+      "styles": [
+        "vintage"
+      ]
+    },
+    "BSTXLOFLQU40TUBL": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LIT55MDER928": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "athletic",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "BSTFLTU|30BL": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAALKBFF0BF": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GLWATTLE961": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "athletic",
+        "luxury"
+      ]
+    },
+    "BSTQUH2|1.|INTU(W": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BSTNE|QUH2|1.(NPI": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "pink",
+        "hex": "#FFC0CB",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GLTHRMUG353": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "coffee",
+        "hex": "#6F4E37",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAMUGD4EEDA": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAGEA90722D": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "BTHQUH2FLTUMI": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAXOZ5F311A": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "rose",
+        "hex": "#FF007F",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAXOZ78615E": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BREEDSTQUH2|1.(VVI": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "violet",
+        "hex": "#EE82EE",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STALOW5D4EA5": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BTHQUH2FLTUBLSP40OZ": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAHER7CF4D3": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BTHQUH2FLTUBL2.40OZ": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BSTNE|QUH2|1.(NGR": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "green",
+        "hex": "#008000",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BSTFLTU|30LI": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GOATBALACK889": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STARED2B78BD": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "red",
+        "hex": "#FF0000",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STALOW54893B": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "rose",
+        "hex": "#FF007F",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STALUEA44215": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BTHQUH2FLTUFU40OZ": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAOSSF8BD2A": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAXOZA7E38F": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "rose",
+        "hex": "#FF007F",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BSTICFLSTTU(WST": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STARONA7B7A1": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BTHQUH2FLTUCR40OZ": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "cream",
+        "hex": "#FFFDD0",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAECOB0246E": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "FRAEDP286B49": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BTHQUH2FLTUSTSTSH40OZ": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAEEN101822": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "green",
+        "hex": "#008000",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "FRAEDP599FAF": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STAFEEBE2F4E": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "coffee",
+        "hex": "#6F4E37",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STACAM2C6BB0": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPBOX499": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPOF1970": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "luxury"
+      ]
+    },
+    "LAPOPOF1753": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "luxury",
+        "grunge"
+      ]
+    },
+    "LAPOPOF1776": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "chocolate",
+        "hex": "#7B3F00",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPBOX774": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPURE841": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "LAPOPANT547": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPANT264": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "luxury"
+      ]
+    },
+    "LAPOPANT827": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "POPARD64ED21": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPUSH254": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPUSH240": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPANT808": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BEANGE225B2A": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "orange",
+        "hex": "#FFA500",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LITSTOECK513": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "red",
+        "hex": "#FF0000",
+        "family": "warm"
+      },
+      "styles": [
+        "streetwear",
+        "athletic",
+        "vintage"
+      ]
+    },
+    "LAPOPANT240": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "luxury"
+      ]
+    },
+    "LAPOPANT570": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPANT949": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "green",
+        "hex": "#008000",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPURE488": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "green",
+        "hex": "#008000",
+        "family": "cool"
+      },
+      "styles": [
+        "formal",
+        "luxury"
+      ]
+    },
+    "LAPOPUSH767": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "luxury"
+      ]
+    },
+    "LAPOPURE976": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPANT623": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPXES834": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "green",
+        "hex": "#008000",
+        "family": "cool"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "LAPOPANT639": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPUSH326": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPUSH158": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "POPBOX859587": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPURE475": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "LAPOPANT175": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "POPBOX1BE7B8": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPASE611": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "athletic"
+      ]
+    },
+    "LAPOPUSH166": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "POPBOXE61DD2": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPUSH662": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPURE569": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BFCOLRDS386": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "bohemian"
+      ]
+    },
+    "LAPOPURE139": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "LABUYF11677": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "luxury",
+        "grunge"
+      ]
+    },
+    "LAPOPBOX012": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "LAPOPBOX141": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPBOX968": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "brown",
+        "hex": "#8B4513",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "NIKURECC81EC": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "luxury"
+      ]
+    },
+    "LAPOPBOX520": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "luxury"
+      ]
+    },
+    "BEAXXIADFA89": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "minimalist"
+      ]
+    },
+    "LAPOPANT009": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPOLL386": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "formal"
+      ]
+    },
+    "LABUYOF1442": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "chocolate",
+        "hex": "#7B3F00",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "POPXX1D0F5E1": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "THEXAM5F8BA9": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BF404ACT877": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "POPANT385A96": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPURE963": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPUSH693": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LAPOPOLL047": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "LAPOPUSH680": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "WHWHODED179": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "gold",
+        "hex": "#FFD700",
+        "family": "warm"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "THEALK2C3A6F": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "GYMACK25A452": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "THEURE5EE3BA": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "THEREYAE6990": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "grey",
+        "hex": "#808080",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "GYMREYF67EF7": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "grey",
+        "hex": "#808080",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "THEX20E08659": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "LIT63MDER653": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "athletic",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "LITJOIDER016": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "LITLITACK203": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "athletic",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "THEDOW7B49F3": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "WHWHODED944": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "GYMACK3141EC": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "GISOUHONOSE867": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "rose",
+        "hex": "#FF007F",
+        "family": "warm"
+      },
+      "styles": [
+        "vintage"
+      ]
+    },
+    "WHWHODED719": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "forest",
+        "hex": "#228B22",
+        "family": "cool"
+      },
+      "styles": [
+        "formal",
+        "athletic"
+      ]
+    },
+    "GYMACK7E517C": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "GYMACK83E853": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "GYMACK1CCF4E": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "LITDOUF50922": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "LITLITDAY598": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LITLITNES404": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LITLITACK691": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "LITCONLLS274": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "brown",
+        "hex": "#8B4513",
+        "family": "warm"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "BFGETNKD815": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "FINPEN663A21": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "lavender",
+        "hex": "#E6E6FA",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "PEPIGED92CE4": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "beige",
+        "hex": "#F5F5DC",
+        "family": "neutral"
+      },
+      "styles": [
+        "minimalist"
+      ]
+    },
+    "DPICELET138": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "CACANT712": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BLUOLD369": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "TEN5MM042": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "preppy"
+      ]
+    },
+    "SQUING164": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "DPSUN6MM410": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "preppy"
+      ]
+    },
+    "MIC3MM665": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "preppy"
+      ]
+    },
+    "DPDIVANT109": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "ROU5MM814": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "preppy"
+      ]
+    },
+    "MULOLD951": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "DPBLA5MM765": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "preppy"
+      ]
+    },
+    "BAGITE817": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "preppy"
+      ]
+    },
+    "SACANT538": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "8MMOSE116": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "rose",
+        "hex": "#FF007F",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BAG0MM204": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "preppy"
+      ]
+    },
+    "BLULET429": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "preppy"
+      ]
+    },
+    "ROU5MM258": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "CIRACK502": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BLA5MM214": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "preppy"
+      ]
+    },
+    "ALLOLD372": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "MELAIN323": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "MIDITE075": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BLALET165": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "preppy"
+      ]
+    },
+    "MIC3MM408": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "preppy"
+      ]
+    },
+    "NAIITE902": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "CUB6MM662": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "DPCIRING093": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "6MMLOW394": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "yellow",
+        "hex": "#FFFF00",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "DPMIC6MM132": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "vintage"
+      ]
+    },
+    "MIC6MM817": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "ICELET017": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "VENAIN088": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BAROSE594": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "rose",
+        "hex": "#FF007F",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "6MMITE242": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "BARITE467": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "PREING145": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "CUR4MM040": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "MELAIN352": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "TENITE589": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "preppy"
+      ]
+    },
+    "TENLOW244": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "yellow",
+        "hex": "#FFFF00",
+        "family": "warm"
+      },
+      "styles": [
+        "preppy"
+      ]
+    },
+    "CROLOW576": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "yellow",
+        "hex": "#FFFF00",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "10MITE543": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "12MITE365": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "DPFLAACK881": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "minimalist",
+        "preppy",
+        "grunge"
+      ]
+    },
+    "SQUING788": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "SWILOW791": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "yellow",
+        "hex": "#FFFF00",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STALET663": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "8MMLOW337": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "yellow",
+        "hex": "#FFFF00",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "ICEANT494": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "DPBAG0MM880": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal",
+        "preppy"
+      ]
+    },
+    "PAVLOW265": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "yellow",
+        "hex": "#FFFF00",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "CLALOW167": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "yellow",
+        "hex": "#FFFF00",
+        "family": "warm"
+      },
+      "styles": [
+        "vintage"
+      ]
+    },
+    "KAWANT619": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "DPSUNAIN596": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "PIN4MM266": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "pink",
+        "hex": "#FFC0CB",
+        "family": "cool"
+      },
+      "styles": [
+        "preppy"
+      ]
+    },
+    "LOGLESABF3D4": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "yellow",
+        "hex": "#FFFF00",
+        "family": "warm"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "ZEBLES3F697F": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "purple",
+        "hex": "#800080",
+        "family": "cool"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "LOGLES3DD3CD": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "OFRLES146AED": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "FLILESA792AE": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "TF1LESC5D751": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "FALLES05AEE8": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "GOSUSUXTHNOFARTJAVEGOAPGO_G_SS20J87_GOLD": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "gold",
+        "hex": "#FFD700",
+        "family": "warm"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "GOPAPAPEMABAPUDEFOAPMU_G_P25JK059": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "forest",
+        "hex": "#228B22",
+        "family": "cool"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "GOSUSUXTHNOFATRANEXPUJABLAPBL_G_SS17J1_BLACK": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "GOSUSUXTHNOFARTJAVEBRREAPRE_G_SS20J87_BRIGHT_RED": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "red",
+        "hex": "#FF0000",
+        "family": "warm"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "GOSUSUGOTETASESHJABLAPBL_G_SS24J12_BLACK": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "GOATBRIRED023": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "GOSUSUXTHNOFASUSEREMOPRJAMUCAAPMU_G_SS22J6_MULTI_CAMO": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "multi",
+        "hex": "#RAINBOW",
+        "family": "neutral"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "GOCACAJABYTRSCXNINRBHJALIAPTA_G_DM1275_250": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GOATTHEUNE412": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "GOATSUPLUE311": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "GOATSUPOWN898": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "brown",
+        "hex": "#8B4513",
+        "family": "warm"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "GOATTHEINT261": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "brown",
+        "hex": "#8B4513",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GOATSUPAMO990": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "multi",
+        "hex": "#RAINBOW",
+        "family": "neutral"
+      },
+      "styles": [
+        "streetwear",
+        "athletic"
+      ]
+    },
+    "GOSUSU2IN1GOTESHWIVEPUAPPU_G_FW22J12_PURPLE": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "purple",
+        "hex": "#800080",
+        "family": "cool"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "GOCACAJABYTRSCXNINRBHJABLAPBL_G_DM1275_010": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GOATSUPACK365": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "GOSUSUGOTESUHANAACBL_G_SS24H71_NAVY": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "navy",
+        "hex": "#000080",
+        "family": "cool"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "GOATSUPIVE196": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "olive",
+        "hex": "#808000",
+        "family": "neutral"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "GOATBRITLE100": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "grey",
+        "hex": "#808080",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "GOATSUPOLD561": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "gold",
+        "hex": "#FFD700",
+        "family": "warm"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "GOSUSUXTHNOFARTJAVEBLAPBL_G_SS20J87_BLACK": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "GOMOMOGRPABLAPBL_G_16417_35_549F9_999": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GOATANDITE860": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GOATARCACK896": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GOATTHEVEL043": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GOMOMOGEXKIMOPANAAPBL_G_1093_1FW170203KMP_NAVY": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "navy",
+        "hex": "#000080",
+        "family": "cool"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "GOBABACASHMUCABEACTA_G_1J20_182_035_BEIGE": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "beige",
+        "hex": "#F5F5DC",
+        "family": "neutral"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "GOATHERACK046": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GOATSAIPIE431": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "minimalist"
+      ]
+    },
+    "SUPVERF8DD8F": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "silver",
+        "hex": "#C0C0C0",
+        "family": "neutral"
+      },
+      "styles": [
+        "streetwear",
+        "minimalist"
+      ]
+    },
+    "SUPRED74CDD2": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "red",
+        "hex": "#FF0000",
+        "family": "warm"
+      },
+      "styles": [
+        "streetwear",
+        "minimalist"
+      ]
+    },
+    "BCSIDATE994": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "BCHANBOX807": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "luxury"
+      ]
+    },
+    "GLGLOLES248": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "orange",
+        "hex": "#FFA500",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GLFIEKET438": {
+      "component_type": "TOP",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GISOUHONNEY966": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "vintage"
+      ]
+    },
+    "CERECRELIMSET050": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "mint",
+        "hex": "#98FF98",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXHERRON415": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXHERANC731": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXHERLAS091": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "rose",
+        "hex": "#FF007F",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXHERANC374": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "rose",
+        "hex": "#FF007F",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXHERMEL235": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "SUPQUA98012F": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "aqua",
+        "hex": "#00FFFF",
+        "family": "cool"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "STOCKXLOUOWN458": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "brown",
+        "hex": "#8B4513",
+        "family": "warm"
+      },
+      "styles": [
+        "streetwear",
+        "luxury"
+      ]
+    },
+    "STOCKXHERNCE425": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXHERIER244": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXHERITE820": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LOGWELC2A963": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic"
+      ]
+    },
+    "STOCKXBALINK506": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "pink",
+        "hex": "#FFC0CB",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXOFFMAT007": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "off-white",
+        "hex": "#FAF9F6",
+        "family": "neutral"
+      },
+      "styles": [
+        "streetwear",
+        "luxury"
+      ]
+    },
+    "STOCKXHERRON761": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXHERAIR116": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXHERBAN943": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GLGETDUO186": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LITFOURAY880": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "minimalist"
+      ]
+    },
+    "STOCKXHERLON039": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXHERMEL564": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "SUPACK9EC6C5": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "SUPREDEFFE69": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "red",
+        "hex": "#FF0000",
+        "family": "warm"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "STOCKXHERREL003": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXHERLEU133": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GOATBALACK699": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXHERBAN545": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GOATCAPASS868": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXJACIPE676": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXHERRLE212": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GOGUGUTROFLISCPIACPI_G_419648_3G932_5800": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "pink",
+        "hex": "#FFC0CB",
+        "family": "cool"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "GOATSUPACK855": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "BAPOWNC00EAF": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "brown",
+        "hex": "#8B4513",
+        "family": "warm"
+      },
+      "styles": [
+        "streetwear"
+      ]
+    },
+    "STOCKXJACIPE851": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXHERNCE899": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXCHR606827": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "STOCKXJACIPE187": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "NEBENYER819": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal",
+        "minimalist"
+      ]
+    },
+    "NEBENYER760": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "STOCKXLOURAM005": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "brown",
+        "hex": "#8B4513",
+        "family": "warm"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "STOCKXLOUOWN595": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "brown",
+        "hex": "#8B4513",
+        "family": "warm"
+      },
+      "styles": [
+        "formal",
+        "streetwear",
+        "luxury"
+      ]
+    },
+    "STOCKXLOUISE531": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "turquoise",
+        "hex": "#40E0D0",
+        "family": "cool"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "STOCKXLOUITE628": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "multicolor",
+        "hex": "#RAINBOW",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "BFBANNFT076": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LITAWEPER798": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LITAWEF50090": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "brown",
+        "hex": "#8B4513",
+        "family": "warm"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "SUPRED0959D4": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "red",
+        "hex": "#FF0000",
+        "family": "warm"
+      },
+      "styles": [
+        "streetwear",
+        "minimalist"
+      ]
+    },
+    "SUPRED9D69B4": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "red",
+        "hex": "#FF0000",
+        "family": "warm"
+      },
+      "styles": [
+        "formal",
+        "streetwear"
+      ]
+    },
+    "STOCKXINT100231": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "HER023C15805": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "gold",
+        "hex": "#FFD700",
+        "family": "warm"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "LULULONE073": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "bone",
+        "hex": "#E3DAC9",
+        "family": "neutral"
+      },
+      "styles": [
+        "athletic",
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "LULULACK830": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "minimalist"
+      ]
+    },
+    "LULULPOR251": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "silver",
+        "hex": "#C0C0C0",
+        "family": "neutral"
+      },
+      "styles": [
+        "formal",
+        "athletic",
+        "luxury"
+      ]
+    },
+    "LULULAPE711": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "multi",
+        "hex": "#RAINBOW",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "minimalist"
+      ]
+    },
+    "LULULITE334": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "white",
+        "hex": "#FFFFFF",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual",
+        "formal",
+        "athletic",
+        "luxury"
+      ]
+    },
+    "GUEEDTF86EC9": {
+      "component_type": "OTHER",
+      "color": {
+        "primary": "unknown",
+        "hex": null,
+        "family": "unknown"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "WAY2012BA0927": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "CAZ1012BA0883": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "grey",
+        "hex": "#808080",
+        "family": "neutral"
+      },
+      "styles": [
+        "minimalist"
+      ]
+    },
+    "WAY1120.BB0930": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "yellow",
+        "hex": "#FFFF00",
+        "family": "warm"
+      },
+      "styles": [
+        "luxury",
+        "minimalist"
+      ]
+    },
+    "CAZ1014BA0842": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "athletic",
+        "minimalist"
+      ]
+    },
+    "WAY101CBA0746": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "minimalist"
+      ]
+    },
+    "WBP2010BA0632": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "formal"
+      ]
+    },
+    "CAZ101AHBA0842": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "grey",
+        "hex": "#808080",
+        "family": "neutral"
+      },
+      "styles": [
+        "minimalist"
+      ]
+    },
+    "WAZ111ABA0875": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "black",
+        "hex": "#000000",
+        "family": "neutral"
+      },
+      "styles": [
+        "minimalist"
+      ]
+    },
+    "CAZ101AGBA0842": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "grey",
+        "hex": "#808080",
+        "family": "neutral"
+      },
+      "styles": [
+        "casual"
+      ]
+    },
+    "WBP1113BA0000": {
+      "component_type": "ACCESSORY",
+      "color": {
+        "primary": "blue",
+        "hex": "#0000FF",
+        "family": "cool"
+      },
+      "styles": [
+        "formal"
+      ]
+    }
+  },
+  "statistics": {
+    "total_products": 585,
+    "wearable_products": 272,
+    "component_distribution": {
+      "ACCESSORY": 140,
+      "TOP": 55,
+      "BOTTOM": 2,
+      "FOOTWEAR": 75,
+      "OTHER": 313
+    },
+    "category_distribution": {
+      "figures": 50,
+      "jewelry": 48,
+      "kitchen & dining accessories": 46,
+      "tops": 44,
+      "wearable technology": 42,
+      "casual footwear": 34,
+      "fragrances": 33,
+      "watches": 27,
+      "home & furniture accessories": 27,
+      "outdoor apparel & accessories": 26,
+      "performance footwear": 14,
+      "cosmetics": 14,
+      "drinkware & barware": 13,
+      "home decor": 13,
+      "footwear accessories": 12,
+      "consumer electronics accessories": 11,
+      "fitness & recovery": 11,
+      "health & wellness accessories": 8,
+      "Apparel": 7,
+      "Shoes": 7
+    },
+    "price_stats": {
+      "min": 399.0,
+      "max": 445000.0,
+      "avg": 21997.85,
+      "median": 6612.0,
+      "q1": 3699.0,
+      "q3": 13349.0
+    },
+    "color_distribution": {
+      "unknown": 257,
+      "black": 97,
+      "white": 46,
+      "blue": 23,
+      "red": 13,
+      "rose": 13,
+      "grey": 12,
+      "brown": 12,
+      "gold": 12,
+      "green": 11,
+      "yellow": 10,
+      "pink": 9,
+      "navy": 8,
+      "cream": 4,
+      "lavender": 4
+    },
+    "color_family_distribution": {
+      "unknown": 257,
+      "warm": 72,
+      "neutral": 188,
+      "cool": 68
+    },
+    "style_distribution": {
+      "casual": 358,
+      "athletic": 152,
+      "formal": 82,
+      "minimalist": 67,
+      "luxury": 52,
+      "streetwear": 51,
+      "vintage": 33,
+      "preppy": 33,
+      "grunge": 4,
+      "bohemian": 1
+    },
+    "top_brands": {
+      "stanley": 68,
+      "pop mart": 49,
+      "Como Atelier": 46,
+      "whoop": 45,
+      "supreme": 23,
+      "nike": 20,
+      "rhode": 20,
+      "hermes": 18,
+      "fear of god": 17,
+      "adidas": 14
+    },
+    "gender_distribution": {
+      "('unisex',)": 442,
+      "('male',)": 112,
+      "('female',)": 31
+    },
+    "missing_data": {
+      "no_description": 364,
+      "no_image": 1,
+      "no_category": 2,
+      "unknown_color": 257
+    }
+  }
+}

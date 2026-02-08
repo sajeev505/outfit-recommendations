@@ -44,14 +44,21 @@ Initialize a FastAPI project for an outfit recommendation system with the follow
     main.py
     requirements.txt
   /frontend
+    /public
     /src
       /components
       /pages
       /services
+    index.html
     package.json
+    postcss.config.js
+    tailwind.config.js
+    tsconfig.json
+    vite.config.ts
   /data
     products.json    # We'll load the Excel here
-  /skills           # Copy the SKILL.md files here
+  /skills
+    /brand-design    # Brand guidelines and design system
   README.md
   .env.example
   .gitignore

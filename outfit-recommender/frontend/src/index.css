@@ -1,0 +1,173 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   CULTURE CIRCLE DESIGN SYSTEM
+   Swiss/International Style
+   ============================================ */
+
+@layer base {
+
+    /* CSS Custom Properties */
+    :root {
+        /* Brand Blue */
+        --brand: #0108a3;
+        --brand-light: #3b82f6;
+        --brand-dark: #010672;
+
+        /* Surface Colors */
+        --surface-dark: #0f0f0f;
+        --surface: #181818;
+        --surface-light: #1e1e1e;
+        --surface-elevated: #242424;
+        --surface-muted: #2d2d2d;
+
+        /* Text Colors */
+        --text-primary: #ffffff;
+        --text-secondary: #9ca3af;
+        --text-muted: #666666;
+
+        /* Borders */
+        --border-subtle: rgba(255, 255, 255, 0.1);
+        --border-default: rgba(255, 255, 255, 0.15);
+        --border-strong: rgba(255, 255, 255, 0.25);
+
+        /* Semantic */
+        --success: #16a34a;
+        --error: #dc2626;
+        --warning: #eab308;
+        --info: #3b82f6;
+
+        /* Timing */
+        --duration-fast: 150ms;
+        --duration-base: 200ms;
+        --duration-slow: 300ms;
+    }
+
+    /* Base Resets */
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    html {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: optimizeLegibility;
+    }
+
+    body {
+        @apply bg-surface-dark text-white;
+        font-feature-settings: 'kern' 1, 'liga' 1;
+    }
+
+    /* Selection */
+    ::selection {
+        background: var(--brand);
+        color: white;
+    }
+
+    /* Focus Visible */
+    :focus-visible {
+        outline: 2px solid var(--brand);
+        outline-offset: 2px;
+    }
+
+    /* Scrollbar - Swiss Minimal */
+    ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: var(--surface-dark);
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: var(--surface-muted);
+        border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+        background: var(--text-muted);
+    }
+}
+
+@layer components {
+
+    /* Swiss Grid Container */
+    .container-swiss {
+        @apply max-w-7xl mx-auto px-6;
+    }
+
+    /* Card Base */
+    .card {
+        @apply bg-surface rounded-lg p-6;
+        border: 1px solid var(--border-subtle);
+        transition: transform var(--duration-base) ease,
+            box-shadow var(--duration-base) ease;
+    }
+
+    .card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Section Title */
+    .section-title {
+        @apply text-xs font-semibold uppercase tracking-wider text-gray-400 mb-4;
+    }
+
+    /* Divider */
+    .divider {
+        @apply h-px w-full bg-white/10;
+    }
+}
+
+@layer utilities {
+
+    /* Text Gradient - Brand */
+    .text-gradient-brand {
+        background: linear-gradient(135deg, var(--brand-light), var(--brand));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+    /* Glass Effect (subtle, not overdone) */
+    .glass-subtle {
+        background: rgba(24, 24, 24, 0.8);
+        backdrop-filter: blur(8px);
+        border: 1px solid var(--border-subtle);
+    }
+
+    /* Skeleton Loading */
+    .skeleton {
+        background: linear-gradient(90deg,
+                var(--surface-light) 25%,
+                var(--surface-muted) 50%,
+                var(--surface-light) 75%);
+        background-size: 200% 100%;
+        animation: skeleton 1.5s infinite;
+    }
+
+    /* Hide scrollbar but keep functionality */
+    .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* Swiss Grid Lines (decorative) */
+    .grid-lines {
+        background-image:
+            linear-gradient(var(--border-subtle) 1px, transparent 1px),
+            linear-gradient(90deg, var(--border-subtle) 1px, transparent 1px);
+        background-size: 48px 48px;
+    }
+}
