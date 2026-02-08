@@ -2,15 +2,143 @@
 
 This guide covers everything you need to run, test, and deploy the Culture Circle Outfit Recommendation System.
 
+**Platform:** Windows 11 with Git Bash Terminal  
+**Base Directory:** `d:/SanjeevProjects/culture_circle`
+
 ---
 
 ## Table of Contents
 
-1. [Local Development (Offline)](#1-local-development-offline)
-2. [Running Tests](#2-running-tests)
-3. [Docker Setup (Optional)](#3-docker-setup-optional)
-4. [Deploy to Free Cloud Services](#4-deploy-to-free-cloud-services)
-5. [Troubleshooting](#5-troubleshooting)
+1. [Project Folder Structure](#project-folder-structure)
+2. [Local Development (Offline)](#1-local-development-offline)
+3. [Running Tests](#2-running-tests)
+4. [Docker Setup (Optional)](#3-docker-setup-optional)
+5. [Deploy to Free Cloud Services](#4-deploy-to-free-cloud-services)
+6. [Troubleshooting](#5-troubleshooting)
+
+---
+
+## Project Folder Structure
+
+```
+culture_circle/
+├── .agent/
+│   └── workflows/
+│       └── design.md
+├── Agent-Skills/
+│   └── skills/
+├── docs/
+│   ├── AI_INTEGRATION.md
+│   ├── BACKEND_ARCHITECTURE.md
+│   ├── DEVELOPER_INSTRUCTIONS.md
+│   ├── MASTER_LEARNING_PLAN.md
+│   └── QUICK_REFERENCE.md
+├── outfit-recommender/
+│   ├── backend/
+│   │   ├── app/
+│   │   │   ├── api/
+│   │   │   │   ├── __init__.py
+│   │   │   │   ├── recommendations.py
+│   │   │   │   └── routes.py
+│   │   │   ├── core/
+│   │   │   │   ├── __init__.py
+│   │   │   │   ├── cache.py
+│   │   │   │   └── cache_warming.py
+│   │   │   ├── models/
+│   │   │   │   ├── __init__.py
+│   │   │   │   ├── enums.py
+│   │   │   │   ├── outfit.py
+│   │   │   │   └── product.py
+│   │   │   ├── services/
+│   │   │   │   ├── __init__.py
+│   │   │   │   ├── ai_service.py
+│   │   │   │   ├── color_service.py
+│   │   │   │   ├── recommendation_service.py
+│   │   │   │   └── style_service.py
+│   │   │   ├── utils/
+│   │   │   │   ├── __init__.py
+│   │   │   │   ├── analyze_data.py
+│   │   │   │   ├── load_data.py
+│   │   │   │   └── monitoring.py
+│   │   │   ├── workers/
+│   │   │   │   ├── __init__.py
+│   │   │   │   └── cache_warmer.py
+│   │   │   └── __init__.py
+│   │   ├── tests/
+│   │   │   ├── performance/
+│   │   │   │   ├── conftest.py
+│   │   │   │   ├── locustfile.py
+│   │   │   │   ├── test_cache_efficiency.py
+│   │   │   │   ├── test_concurrent_requests.py
+│   │   │   │   ├── test_recommendation_speed.py
+│   │   │   │   └── README.md
+│   │   │   ├── conftest.py
+│   │   │   ├── test_api_endpoints.py
+│   │   │   ├── test_color_service.py
+│   │   │   ├── test_data_quality.py
+│   │   │   ├── test_recommendation_engine.py
+│   │   │   ├── test_style_service.py
+│   │   │   └── README.md
+│   │   ├── venv/                    # Virtual environment (auto-generated)
+│   │   ├── .dockerignore
+│   │   ├── Dockerfile
+│   │   ├── main.py
+│   │   ├── pytest.ini
+│   │   └── requirements.txt
+│   ├── data/
+│   │   ├── category_mappings.json
+│   │   ├── Culture Circle Project Data.xlsx
+│   │   ├── data_analysis_report.md
+│   │   ├── products.json
+│   │   └── products_clean.json
+│   ├── frontend/
+│   │   ├── node_modules/            # Dependencies (auto-generated)
+│   │   ├── public/
+│   │   ├── src/
+│   │   │   ├── assets/
+│   │   │   ├── components/
+│   │   │   │   ├── recommend/
+│   │   │   │   └── ui/
+│   │   │   ├── hooks/
+│   │   │   ├── pages/
+│   │   │   │   ├── DesignDemo.tsx
+│   │   │   │   ├── ProductDetail.tsx
+│   │   │   │   └── Recommend.tsx
+│   │   │   ├── services/
+│   │   │   ├── App.css
+│   │   │   ├── App.tsx
+│   │   │   ├── index.css
+│   │   │   ├── main.tsx
+│   │   │   └── types.ts
+│   │   ├── .dockerignore
+│   │   ├── .gitignore
+│   │   ├── Dockerfile
+│   │   ├── eslint.config.js
+│   │   ├── index.html
+│   │   ├── nginx.conf
+│   │   ├── package.json
+│   │   ├── package-lock.json
+│   │   ├── postcss.config.js
+│   │   ├── tailwind.config.js
+│   │   ├── tsconfig.app.json
+│   │   ├── tsconfig.json
+│   │   ├── tsconfig.node.json
+│   │   ├── vite.config.ts
+│   │   └── README.md
+│   ├── skills/
+│   ├── .env.example
+│   ├── .gitignore
+│   ├── DEPLOY.md
+│   ├── docker-compose.yml
+│   ├── README.md
+│   └── render.yaml
+├── problem Statement/
+│   ├── Culture Circle Problem Statement.md
+│   ├── Culture Circle Project Data without images.xlsx
+│   ├── Problem-statement_Culture__Circle.pdf
+│   └── image*.png                   # Reference images
+└── INSTRUCTIONS.md                  # This file
+```
 
 ---
 
@@ -25,49 +153,55 @@ Make sure you have these installed:
 | Python | 3.11+ | [python.org](https://www.python.org/downloads/) |
 | Node.js | 18+ | [nodejs.org](https://nodejs.org/) |
 | Git | Any | [git-scm.com](https://git-scm.com/) |
+| Git Bash | Included with Git | [git-scm.com](https://git-scm.com/) |
 | Docker | (Optional) | [docker.com](https://www.docker.com/products/docker-desktop/) |
 
-### Step 1: Clone/Navigate to Project
+### Step 1: Open Git Bash at Project Root
+
+Open Git Bash and navigate to the project:
 
 ```bash
-cd d:\SanjeevProjects\culture_circle\outfit-recommender
+cd /d/SanjeevProjects/culture_circle
 ```
 
 ---
 
 ### Step 2: Backend Setup
 
-#### 2.1 Create Virtual Environment
+#### 2.1 Navigate to Backend Directory
 
 ```bash
-cd backend
+cd outfit-recommender/backend
+```
 
+#### 2.2 Create Virtual Environment
+
+```bash
 # Create virtual environment
 python -m venv venv
 
-# Activate it (Windows)
-venv\Scripts\activate
-
-# Activate it (Mac/Linux)
-# source venv/bin/activate
+# Activate it (Git Bash on Windows)
+source venv/Scripts/activate
 ```
 
-#### 2.2 Install Dependencies
+> **Note:** In Git Bash, use `source venv/Scripts/activate` instead of `venv\Scripts\activate`
+
+#### 2.3 Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-#### 2.3 Create Environment File (Optional)
-
-Create a `.env` file in the `/backend` folder:
+#### 2.4 Create Environment File (Optional)
 
 ```bash
-# Copy from example
-copy ..\\.env.example .env
+# Navigate back to outfit-recommender and copy .env.example
+cd ..
+cp .env.example backend/.env
+cd backend
 ```
 
-Or create manually with these contents:
+Or create `.env` manually in `/outfit-recommender/backend/` with these contents:
 
 ```env
 # AI Configuration (optional - works without these)
@@ -89,7 +223,7 @@ DEBUG=true
 
 > **Note:** The app works perfectly without AI keys - it uses template-based reasoning as fallback.
 
-#### 2.4 Start Backend Server
+#### 2.5 Start Backend Server
 
 ```bash
 # From the backend folder with venv activated
@@ -113,10 +247,10 @@ INFO:     Engine initialized successfully
 
 ### Step 3: Frontend Setup
 
-Open a **new terminal window**:
+Open a **new Git Bash terminal window**:
 
 ```bash
-cd d:\SanjeevProjects\culture_circle\outfit-recommender\frontend
+cd /d/SanjeevProjects/culture_circle/outfit-recommender/frontend
 
 # Install dependencies
 npm install
@@ -152,10 +286,10 @@ npm run dev
 ### Backend Tests
 
 ```bash
-cd backend
+cd /d/SanjeevProjects/culture_circle/outfit-recommender/backend
 
 # Make sure venv is activated
-venv\Scripts\activate
+source venv/Scripts/activate
 
 # Run all tests
 pytest
@@ -177,7 +311,7 @@ pytest tests/performance/ -v
 
 After running with `--cov-report=html`, open:
 ```
-backend/htmlcov/index.html
+/d/SanjeevProjects/culture_circle/outfit-recommender/backend/htmlcov/index.html
 ```
 
 ### Performance Tests
@@ -196,7 +330,7 @@ pytest tests/performance/test_cache_efficiency.py -v
 ### Load Testing with Locust
 
 ```bash
-cd backend
+cd /d/SanjeevProjects/culture_circle/outfit-recommender/backend
 
 # Install locust if not installed
 pip install locust
@@ -218,7 +352,7 @@ Docker provides a complete isolated environment with Redis caching.
 ### Using Docker Compose
 
 ```bash
-cd d:\SanjeevProjects\culture_circle\outfit-recommender
+cd /d/SanjeevProjects/culture_circle/outfit-recommender
 
 # Build and start all services
 docker-compose up --build
@@ -242,12 +376,12 @@ docker-compose logs -f
 
 ```bash
 # Build backend only
-cd backend
+cd /d/SanjeevProjects/culture_circle/outfit-recommender/backend
 docker build -t outfit-backend .
 docker run -p 8000:8000 outfit-backend
 
 # Build frontend only
-cd frontend
+cd /d/SanjeevProjects/culture_circle/outfit-recommender/frontend
 docker build -t outfit-frontend .
 docker run -p 3000:80 outfit-frontend
 ```
@@ -340,9 +474,9 @@ Follow the Render backend steps above.
 
 ### Option D: Fly.io
 
-**Install Fly CLI:**
+**Install Fly CLI (Git Bash):**
 ```bash
-# Windows (PowerShell)
+# Using PowerShell (open separately)
 powershell -Command "iwr https://fly.io/install.ps1 -useb | iex"
 
 # Or download from https://fly.io/docs/hands-on/install-flyctl/
@@ -350,7 +484,7 @@ powershell -Command "iwr https://fly.io/install.ps1 -useb | iex"
 
 **Deploy Backend:**
 ```bash
-cd backend
+cd /d/SanjeevProjects/culture_circle/outfit-recommender/backend
 
 # Login
 fly auth login
@@ -381,8 +515,8 @@ fly deploy
 
 #### "Module not found" error
 ```bash
-# Make sure venv is activated
-venv\Scripts\activate
+# Make sure venv is activated (Git Bash)
+source venv/Scripts/activate
 
 # Reinstall dependencies
 pip install -r requirements.txt
@@ -390,11 +524,12 @@ pip install -r requirements.txt
 
 #### "Port already in use"
 ```bash
-# Windows - find and kill process
+# Windows - find and kill process using PowerShell or CMD
+# Open CMD/PowerShell:
 netstat -ano | findstr :8000
 taskkill /PID <PID> /F
 
-# Or use different port
+# Or use different port in Git Bash
 uvicorn main:app --port 8001
 ```
 
@@ -421,30 +556,43 @@ pytest tests/test_color_service.py::test_color_harmony -v
 #### Slow first request (3-4 seconds)
 This is normal on first request after startup - the engine is building the color matrix. Subsequent requests are <1 second.
 
+#### Permission denied when activating venv
+```bash
+# In Git Bash, use forward slashes
+source venv/Scripts/activate
+
+# NOT backslashes
+# venv\Scripts\activate  <- This won't work in Git Bash
+```
+
 ---
 
 ## Quick Reference Commands
 
 ```bash
+# === NAVIGATE TO PROJECT ===
+cd /d/SanjeevProjects/culture_circle
+
 # === BACKEND ===
 cd outfit-recommender/backend
-venv\Scripts\activate
+source venv/Scripts/activate
 uvicorn main:app --reload --port 8000
 
-# === FRONTEND ===
-cd outfit-recommender/frontend
+# === FRONTEND (new terminal) ===
+cd /d/SanjeevProjects/culture_circle/outfit-recommender/frontend
 npm run dev
 
 # === TESTS ===
-cd backend
+cd /d/SanjeevProjects/culture_circle/outfit-recommender/backend
+source venv/Scripts/activate
 pytest -v
 
 # === DOCKER ===
-cd outfit-recommender
+cd /d/SanjeevProjects/culture_circle/outfit-recommender
 docker-compose up --build
 
 # === BUILD FOR PRODUCTION ===
-cd frontend
+cd /d/SanjeevProjects/culture_circle/outfit-recommender/frontend
 npm run build
 # Output in /dist folder
 ```
@@ -475,6 +623,8 @@ npm run build
 - **Frontend Dev:** http://localhost:5173
 - **Project README:** [outfit-recommender/README.md](./outfit-recommender/README.md)
 - **Deployment Guide:** [outfit-recommender/DEPLOY.md](./outfit-recommender/DEPLOY.md)
+- **Developer Docs:** [docs/DEVELOPER_INSTRUCTIONS.md](./docs/DEVELOPER_INSTRUCTIONS.md)
+- **Architecture:** [docs/BACKEND_ARCHITECTURE.md](./docs/BACKEND_ARCHITECTURE.md)
 
 ---
 
